@@ -15,10 +15,12 @@
 //   6. today
 // The 2026-10-13 modified_time was written onto every article the day the
 // sitemap was first submitted, so it is not a per-page content date.
-// Skips noindex pages, 404.html, google verification files and *.md.
+// Skips noindex pages, 404.html, google verification files, *.md, and
+// sitemapExcluded() (request forms, the Wildflower privacy page, localized
+// privacy/terms/GDPR copies, and the /blog/ redirect indexes).
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
-import { listHtml, ROOT, urlToFile } from './lib.mjs';
+import { listHtml, ROOT, urlToFile, sitemapExcluded } from './lib.mjs';
 
 const CHECK = process.argv.includes('--check');
 const today = new Date().toISOString().slice(0, 10);
@@ -64,7 +66,7 @@ function contentLastmod(file, html) {
 
 const entries = [];
 for (const file of listHtml()) {
-  if (file.endsWith('404.html')) continue;
+  if (file.endsWith('404.html') || sitemapExcluded(file)) continue;
   const html = readFileSync(`${ROOT}/${file}`, 'utf8');
   if (/<meta name="robots" content="[^"]*noindex/.test(html)) continue;
   const canon = html.match(/<link rel="canonical" href="([^"]+)"/);

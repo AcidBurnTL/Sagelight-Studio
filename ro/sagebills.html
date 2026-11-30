@@ -323,7 +323,7 @@
                 <div class="glass-card feature-card reveal">
                     <div class="card-icon"><span aria-hidden="true" class="material-symbols-outlined fill">document_scanner</span></div>
                     <h3>Scanare OCR pe dispozitiv</h3>
-                    <p>Fotografiezi o factură Enel, Electrica, ENGIE, Digi sau orice furnizor &mdash; SageBills extrage suma, data și furnizorul folosind Vision framework-ul Apple, complet local.</p>
+                    <p>Fotografiezi o factură Enel, Electrica, ENGIE, Digi sau orice furnizor &mdash; SageBills extrage suma, data, furnizorul și numărul de cont folosind Vision framework-ul Apple, complet local. Imaginea și textul extras nu părăsesc iPhone-ul.</p>
                 </div>
                 <div class="glass-card feature-card reveal">
                     <div class="card-icon"><span aria-hidden="true" class="material-symbols-outlined fill">trending_up</span></div>
@@ -351,6 +351,7 @@
                     <p>Exportă toate înregistrările ca CSV prin share sheet-ul iOS. Util pentru chiriași care trebuie să justifice cheltuielile sau pentru deducere fiscală.</p>
                 </div>
             </div>
+            <p class="text-lead reveal">Facturile stau într-un seif criptat, pe dispozitiv. Nu există un server SageBills și nici un backend Sagelight Studio care să poată citi facturile. Sincronizarea prin iCloud este opțională, iar Apple o criptează end-to-end. Graficele compară cheltuielile de la un an la altul, iar reminderele de scadență merg și offline. Furnizorii mari din România, din UE și din Regatul Unit sunt deja în aplicație; un furnizor propriu se poate adăuga în orice țară, cu moneda folosită acolo. Peste 40 de categorii acoperă și abonamentele de streaming sau de sală. Urmărirea facturilor, predicțiile, detectarea anomaliilor, scanarea și exportul CSV merg fără internet: conexiunea este necesară doar pentru descărcarea aplicației. Aplicația nu include analitice și nici SDK-uri de la terți.</p>
         </div>
     </section>
 
@@ -400,6 +401,10 @@
                 <details class="faq reveal">
                     <summary>Funcționează și pe Mac?</summary>
                     <div class="faq__body">Da. SageBills este un binary universal care rulează nativ pe iPhone (iOS 17+), iPad (iPadOS 17+) și Mac (macOS 14+). Datele se sincronizează prin iCloud-ul tău personal.</div>
+                </details>
+                <details class="faq reveal">
+                    <summary>Funcționează offline?</summary>
+                    <div class="faq__body">Da. Urmărirea facturilor, predicțiile, detectarea anomaliilor, scanarea OCR și exportul CSV funcționează offline. O conexiune la internet este necesară doar pentru a descărca aplicația.</div>
                 </details>
             </div>
         </div>
