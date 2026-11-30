@@ -27,7 +27,7 @@
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="article:published_time" content="2026-11-20">
-    <meta property="article:modified_time" content="2026-11-20">
+    <meta property="article:modified_time" content="2026-11-30">
     <meta property="article:author" content="Florin Nica">
     <meta property="article:section" content="Dokument">
     <meta name="twitter:card" content="summary_large_image">
@@ -248,29 +248,29 @@
 <p><a href="../sagedocs.html">SageDocs</a> är ett krypterat valv för identitetshandlingar, avtal, försäkringar och medicinska dokument, på iPhone, iPad och Mac (iOS 17+, iPadOS 17+, macOS 14+). Hur valvet är byggt står på produktsidan och, kort, i <a href="sagedocs-encrypted-documents.html">guiden om krypterade dokument</a>. Nedan handlar det bara om att använda det för de medicinska dokumenten och försäkringarna hemma.</p>
 <h2>Vad ”för familjen” betyder, konkret</h2>
 <p>SageDocs är ett personligt valv, på dina enheter. Om du slår på iCloud-synk når bara krypterat innehåll molnet, och dokumenten rör sig mellan din iPhone, din iPad och din Mac, via ditt konto. Det är inte ett gemensamt valv, som öppnas automatiskt även för de andra i hemmet.</p>
-<p>I praktiken behåller du i ditt valv de dokument du tar hand om: hemförsäkringen, bilens RCA, sjukförsäkringen, proverna eller läkarintygen som du sparar för dig själv eller för en familjemedlem. När någon behöver ett dokument skickar du bara det dokumentet.</p>
+<p>I praktiken behåller du i ditt valv de dokument du tar hand om: hemförsäkringen, bilens trafikförsäkring, sjukförsäkringen, proverna eller läkarintygen som du sparar för dig själv eller för en familjemedlem. När någon behöver ett dokument skickar du bara det dokumentet.</p>
 <p>Om du också sparar kopior av ett barns dokument stannar de i ditt valv. Enligt <a href="../privacy-policy.html">integritetspolicyn</a> är Sagelights appar inte avsedda för barn under 16 år.</p>
 <h2>Vad som är värt att ha till hands</h2>
 <p>Det är ingen obligatorisk lista och den ersätter inte råd från en läkare eller en jurist. Det är en startpunkt, med de dokument du vanligtvis letar efter i brådska.</p>
 <p>På den medicinska sidan, till exempel: kortet eller brevet för sjukförsäkringen; läkarintyg, utskrivningar eller resultat som du vet kommer att efterfrågas igen; en sammanfattning av behandlingen eller allergierna, om du redan har den från läkaren; vaccinationshäften eller intyg, där du använder dem.</p>
 <p>För försäkringar har samma hushåll vanligtvis flera försäkringsbrev, med olika utgångsdatum:</p>
 <ul>
-<li>bilförsäkringen (RCA och, om du har den, CASCO) — tidsfristerna för RCA och bilens övriga handlingar finns i <a href="../../ro/blog/acte-masina-expirare.html" hreflang="ro" lang="ro">guiden om bilens dokument</a> (på rumänska);</li>
-<li>den obligatoriska hemförsäkringen (PAD) och, om du har den, den frivilliga — vad du sparar efter ett köp finns i <a href="../../ro/blog/acte-de-pastrat-dupa-cumparare-masina-casa.html" hreflang="ro" lang="ro">guiden om dokumenten efter köp av bil eller bostad</a> (på rumänska);</li>
+<li>bilförsäkringen (trafikförsäkringen och, om du har den, en helförsäkring) — tidsfristerna står på brevet; en översikt av bilhandlingar i EU finns i <a href="../../blog/car-documents-checklist.html" hreflang="en" lang="en">guiden om bilens dokument</a> (på engelska);</li>
+<li>hemförsäkringen, om du har en — spara brevet och avtalet; vilka papper du behöver står i avtalet;</li>
 <li>andra försäkringar som du förnyar med jämna mellanrum, till exempel sjuk- eller reseförsäkringen.</li>
 </ul>
 <p>En digital kopia hjälper dig att hitta försäkringsnumret eller att skicka ett dokument. Den ersätter inte originalet där papperet krävs. SageDocs är ett verktyg för personlig hantering, inte ett juridiskt arkiv och inte en ersättning för officiella register.</p>
 <h2>Varför ett valv är värt det, inte bildbiblioteket</h2>
 <p>Ett läkarintyg eller ett försäkringsbrev innehåller uppgifter som du inte vill lämna i ett foto i biblioteket, i ett gammalt e-postmeddelande eller i en chatt. I SageDocs krypteras varje bilaga på enheten med AES-256-GCM, före lagring. Åtkomsten sker med huvud-PIN, Face ID eller Touch ID, och nycklarna stannar i Keychain. Inte en enda byte av dina dokument lämnar enheten till Sagelight.</p>
 <p>Om du slår på iCloud-synk tar Apple bara emot chiffertext. Om du glömmer huvud-PIN och inte kan autentisera dig biometriskt kan dokumenten inte återställas: det finns ingen återställning av nycklarna.</p>
-<p>Hur krypteringen är byggd finns redan i <a href="sagedocs-encrypted-documents.html">guiden om valvet för krypterade dokument</a>. Varför bildbiblioteket och e-posten är en svag plats för kopior av dokument förklaras i <a href="../../ro/blog/scanari-pasaport-buletin-in-siguranta.html" hreflang="ro" lang="ro">guiden om skanningar av id-kort och pass</a> (på rumänska); samma resonemang gäller ett försäkringsbrev eller ett medicinskt dokument.</p>
+<p>Hur krypteringen är byggd finns redan i <a href="sagedocs-encrypted-documents.html">guiden om valvet för krypterade dokument</a>. Varför bildbiblioteket och e-posten är en svag plats för kopior av dokument förklaras i <a href="../../blog/store-passport-id-scans-safely.html" hreflang="en" lang="en">guiden om skanningar av id-kort och pass</a> (på engelska); samma resonemang gäller ett försäkringsbrev eller ett medicinskt dokument.</p>
 <h2>Hur du skiljer dem åt när det är flera personer</h2>
-<p>När valvet har dokument för flera personer måste titeln säga vems dokument det är, inte bara vad det är. ”Sjukförsäkring – Maria” och ”Läkarintyg – Andrei – 2026” går att hitta. Två filer som bara heter ”Prover” gör det inte.</p>
+<p>När valvet har dokument för flera personer måste titeln säga vems dokument det är, inte bara vad det är. ”Sjukförsäkring – Astrid” och ”Läkarintyg – Erik – 2026” går att hitta. Två filer som bara heter ”Prover” gör det inte.</p>
 <p>Kategorin följer dokumentets typ: medicinska dokument i den medicinska kategorin, försäkringsbrev under försäkringar. Utfärdaren är den som utfärdade dokumentet — kliniken, laboratoriet eller försäkringsbolaget — skriven som på papperet. I anteckningarna kan du hålla det som hjälper dig att använda det, till exempel var originalet finns, inte inloggningsuppgifter eller PIN-koder.</p>
 <p>Den fullständiga regeln för de här fälten finns i <a href="sagedocs-document-organization.html">guiden om att ordna dokument</a>. Här räknas konsekvensen: samma sorts dokument, samma sorts titel, med personens namn när det behövs.</p>
 <h2>Försäkringar går ut. Påminnelsen stannar på telefonen</h2>
 <p>Ett försäkringsbrev utan utgångsdatum är ett dokument du hittar, men som du kan glömma. I SageDocs kan du knyta dokumentet till utgångsdatumet och du får en lokal påminnelse, på enheten. Produktsidan ger just försäkringen som exempel, vid sidan av passet, id-kortet och fordonsregistreringen.</p>
-<p>Skriv in datumet från dokumentet, inte ett ungefärligt datum. En påminnelse förnyar inte försäkringen och ersätter inte kontrollen hos försäkringsbolaget. För id-kort och pass finns tidsfristerna i <a href="../../ro/blog/reminder-expirare-pasaport-buletin.html" hreflang="ro" lang="ro">guiden om identitetshandlingars utgång</a> (på rumänska).</p>
+<p>Skriv in datumet från dokumentet, inte ett ungefärligt datum. En påminnelse förnyar inte försäkringen och ersätter inte kontrollen hos försäkringsbolaget. För id-kort och pass gäller datumet på dokumentet. En påminnelse ersätter inte kontrollen hos den som utfärdade det.</p>
 <h2>När du måste skicka ett enda dokument</h2>
 <p>Ofta behöver du inte hela mappen, utan ett försäkringsbrev för en skada eller ett läkarintyg till en tid. Du kan tillfälligt dekryptera och dela bara det valda dokumentet; den tillfälliga filen raderas säkert efter delningen. SageDocs-sidan använder just exemplet med att skicka försäkringskortet.</p>
 <p>Kopian du skickar lämnar valvet: mottagaren får den som en vanlig fil. Kontrollera vem du skickar den till och bifoga inte mer än du blir ombedd. Det finns också en krypterad export, om du vill ta med dig uppgifterna; det är en separat funktion, och det är inte samma sak som att skicka ett enda dokument.</p>
@@ -308,7 +308,7 @@
 
             <section class="related" aria-label="Relaterade artiklar">
                 <h2 class="related__title">Läs också</h2>
-                <div class="related__grid"><a class="related__card" href="sagedocs-encrypted-documents.html"><span class="related__card-cat">Dokument</span><span class="related__card-title">SageDocs: vad ett krypterat dokumentvalv är till för</span></a><a class="related__card" href="sagedocs-document-organization.html"><span class="related__card-cat">Dokument</span><span class="related__card-title">Så ordnar du dina dokument i SageDocs: kategorier, utfärdare och anteckningar</span></a><a class="related__card" href="../../ro/blog/scanari-pasaport-buletin-in-siguranta.html" hreflang="ro" lang="ro"><span class="related__card-cat">Rumänska</span><span class="related__card-title">Unde păstrezi scanarea buletinului pe iPhone</span></a></div>
+                <div class="related__grid"><a class="related__card" href="sagedocs-encrypted-documents.html"><span class="related__card-cat">Dokument</span><span class="related__card-title">SageDocs: vad ett krypterat dokumentvalv är till för</span></a><a class="related__card" href="sagedocs-document-organization.html"><span class="related__card-cat">Dokument</span><span class="related__card-title">Så ordnar du dina dokument i SageDocs: kategorier, utfärdare och anteckningar</span></a><a class="related__card" href="../../blog/store-passport-id-scans-safely.html" hreflang="en" lang="en"><span class="related__card-cat">Engelska</span><span class="related__card-title">How to store passport and ID scans safely on your phone</span></a></div>
             </section>
 
             <div class="article-page__footer">
