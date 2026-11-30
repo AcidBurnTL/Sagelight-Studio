@@ -29,3 +29,27 @@ export function urlToFile(url) {
 export function fileToUrl(file) {
   return ORIGIN + '/' + file.replace(/(^|\/)index\.html$/, '$1');
 }
+
+// Non-English locales. English pages stay at the site root.
+const LOCALES = ['ro', 'de', 'pl', 'fr', 'es', 'it', 'nl', 'pt', 'cz', 'hu', 'sv'];
+
+// Pages that stay published but are omitted from sitemap.xml.
+// Mirrored by check-site.mjs. Do not express this with noindex.
+export function sitemapExcluded(file) {
+  const base = file.split('/').pop();
+  if (base === 'request.html') return true;
+  if (file === 'privacy-wildflower-cottage.html') return true;
+  if (LOCALES.some((locale) =>
+    file === `${locale}/privacy-policy.html` ||
+    file === `${locale}/terms.html` ||
+    file === `${locale}/gdpr.html`)) return true;
+  // /blog/ and /ro/blog/ (and the other locale blogs) redirect to blog.html.
+  if (/(^|\/)blog\/index\.html$/.test(file)) return true;
+  return false;
+}
+
+// blog/index.html -> blog.html, ro/blog/index.html -> ro/blog.html
+export function blogRedirectTarget(file) {
+  if (!/(^|\/)blog\/index\.html$/.test(file)) return null;
+  return file.replace(/blog\/index\.html$/, 'blog.html');
+}
