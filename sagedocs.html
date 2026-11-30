@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="assets/gtag.js?v=20261102a"></script>
-    <title>SageDocs — AES-256 Encrypted Document Vault for iPhone</title>
-    <meta name="description" content="AES-256 encrypted vault for IDs, contracts, insurance, and medical records. Biometric-protected. Encrypted iCloud sync. Subscription on iPhone &amp; Mac.">
-    <meta property="og:title" content="SageDocs — Encrypted Personal Document Vault">
-    <meta property="og:description" content="AES-256 encrypted vault for IDs, contracts, insurance, and personal documents. Biometric-protected. Subscription on iOS &amp; macOS.">
+    <title>SageDocs: Encrypted Document Vault with Expiry Reminders</title>
+    <meta name="description" content="Keep passports, IDs, insurance and contracts encrypted on iPhone, iPad and Mac, with reminders before they expire. No account needed. 7-day free trial.">
+    <meta property="og:title" content="SageDocs: Encrypted Document Vault with Expiry Reminders">
+    <meta property="og:description" content="Keep passports, IDs, insurance and contracts encrypted on iPhone, iPad and Mac, with reminders before they expire. No account needed. 7-day free trial.">
     <meta property="og:type" content="product">
     <meta property="product:price:amount" content="2.99">
     <meta property="product:price:currency" content="USD">
@@ -30,13 +30,13 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="SageDocs — encrypted personal document vault for iPhone and Mac">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="SageDocs — Encrypted Personal Document Vault">
-    <meta name="twitter:description" content="AES-256 encrypted vault. Biometric-protected. Subscription on iOS &amp; macOS.">
+    <meta name="twitter:title" content="SageDocs: Encrypted Document Vault with Expiry Reminders">
+    <meta name="twitter:description" content="Keep passports, IDs, insurance and contracts encrypted on iPhone, iPad and Mac, with reminders before they expire. No account needed. 7-day free trial.">
     <meta name="twitter:image" content="https://sagelight-studio.com/assets/og/sagedocs.png">
     <meta name="apple-itunes-app" content="app-id=6762064711, affiliate-data=pt=128727832&amp;ct=sagelight-website&amp;mt=8">
     <meta name="application-name" content="SageDocs">
     <meta name="theme-color" content="#191724">
-    <meta name="lastmod" content="2026-11-02">
+    <meta name="lastmod" content="2026-11-30">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
     <link rel="canonical" href="https://sagelight-studio.com/sagedocs.html">
     <link rel="alternate" hreflang="en" href="https://sagelight-studio.com/sagedocs.html">
@@ -69,7 +69,7 @@
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "iOS 17, iPadOS 17, macOS 14",
         "isAccessibleForFree": false,
-        "featureList": ["AES-256-GCM encryption", "Face ID, Touch ID and a master PIN", "Encrypted iCloud sync", "Passport and ID expiry reminders"],
+        "featureList": ["AES-256-GCM encryption", "Face ID, Touch ID and a master PIN", "Encrypted iCloud sync", "Passport and ID expiry reminders", "11 document templates", "Auto-fill from a photo, scan or PDF", "Home Screen and Lock Screen widgets", "Timeline and Needs Attention"],
         "offers": {
             "@type": "AggregateOffer",
             "priceCurrency": "USD",
@@ -92,7 +92,7 @@
                 }
             ]
         },
-        "description": "Encrypted personal document vault. AES-256-GCM encryption, biometric/PIN protection, encrypted iCloud sync, expiry tracking. Built for privacy.",
+        "description": "Keep passports, IDs, insurance and contracts encrypted on iPhone, iPad and Mac, with reminders before they expire. No account needed. 7-day free trial.",
         "url": "https://apps.apple.com/app/apple-store/id6762064711?pt=128727832&ct=sagelight-website&mt=8",
         "image": "https://sagelight-studio.com/assets/og/sagedocs.png",
         "author": {
@@ -112,7 +112,7 @@
     </script>
     <script type="application/ld+json">
     {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-        {"@type": "Question", "name": "How much does SageDocs cost?", "acceptedAnswer": {"@type": "Answer", "text": "SageDocs is offered as an auto-renewing subscription via the App Store at $2.99 per month or $24.99 per year. You can cancel anytime in iPhone Settings → [your Apple ID] → Subscriptions; cancellation takes effect at the end of the current period."}},
+        {"@type": "Question", "name": "How much does SageDocs cost?", "acceptedAnswer": {"@type": "Answer", "text": "SageDocs is free to download, and new users get 7 days of full access for free. After that, SageDocs Premium is $2.99 per month or $24.99 per year in the US App Store. Prices may vary by country and are shown in the App Store before you pay. You can cancel anytime in iPhone Settings → [your Apple ID] → Subscriptions; cancellation takes effect at the end of the current period."}},
         {"@type": "Question", "name": "How is my data encrypted?", "acceptedAnswer": {"@type": "Answer", "text": "Every attachment is encrypted with AES-256-GCM before storage. Encryption keys are derived from your master PIN using PBKDF2-SHA256 with 600,000 iterations and a 256-bit per-installation salt. Keys live in the iOS Keychain and are biometric-protected."}},
         {"@type": "Question", "name": "What happens if I forget my master PIN?", "acceptedAnswer": {"@type": "Answer", "text": "Your encrypted documents cannot be recovered. We do not have a backdoor or any way to reset your encryption keys — that is the point of the design."}},
         {"@type": "Question", "name": "Does iCloud see my documents?", "acceptedAnswer": {"@type": "Answer", "text": "No. Documents are encrypted on-device with AES-256-GCM before being synced to iCloud via CloudKit. Apple stores ciphertext only — even Apple cannot decrypt your documents."}},
@@ -426,9 +426,9 @@
                         <div><dt>Unlock</dt><dd>Face ID / Touch ID + master PIN</dd></div>
                         <div><dt>Keys</dt><dd>PBKDF2-SHA256 · 600,000 iterations</dd></div>
                         <div><dt>Sync</dt><dd>Your iCloud, encrypted (optional)</dd></div>
-                        <div><dt>Leaves device</dt><dd class="zero">0 bytes to Sagelight</dd></div>
+                        <div><dt>Leaves device</dt><dd>Documents are never sent to Sagelight. Anonymous usage statistics go to TelemetryDeck.</dd></div>
                         <div><dt>Platforms</dt><dd>iOS 17+ · iPadOS 17+ · macOS 14+</dd></div>
-                        <div><dt>Price</dt><dd>$2.99/month or $24.99/year</dd></div>
+                        <div><dt>Price</dt><dd>$2.99/month or $24.99/year in the US App Store · 7-day free trial</dd></div>
                 </dl>
             </article>
         </div>
@@ -464,8 +464,8 @@
                             <div class="crypto__icon"><span aria-hidden="true" class="material-symbols-outlined fill">fingerprint</span></div>
                             <div>
                                 <h3>Keychain + biometric protection</h3>
-                                <p>Encryption keys live in the iOS Keychain protected by Face ID, Touch ID, or your master PIN. They never appear in plaintext outside of the Secure Enclave.</p>
-                                <div class="mono-spec"><span class="dim">Spec:</span> SECURE ENCLAVE · BIOMETRIC GATED</div>
+                                <p>Encryption keys are stored in the iOS Keychain, protected by Face ID, Touch ID, or your master PIN.</p>
+                                <div class="mono-spec"><span class="dim">Spec:</span> IOS KEYCHAIN · BIOMETRIC GATED</div>
                             </div>
                         </div>
                     </div>
@@ -486,13 +486,13 @@
                     <div class="data-map__link" aria-hidden="true"></div>
                     <div class="data-map__row data-map__row--void">
                         <div class="data-map__icon"><span aria-hidden="true" class="material-symbols-outlined">cloud_off</span></div>
-                        <div class="data-map__text"><strong>Sagelight servers</strong><span>None. Your documents never reach us.</span></div>
-                        <span class="chip ">Zero</span>
+                        <div class="data-map__text"><strong>Sagelight servers</strong><span>None for documents. Only anonymous usage statistics go to TelemetryDeck, and you can turn them off.</span></div>
+                        <span class="chip ">No documents</span>
                     </div>
                     <div class="docs-map__tags">
                         <span class="chip"><span aria-hidden="true" class="material-symbols-outlined">shield_lock</span>Privacy first</span>
-                        <span class="chip"><span aria-hidden="true" class="material-symbols-outlined">memory</span>Secure Enclave</span>
-                        <span class="chip"><span aria-hidden="true" class="material-symbols-outlined">cloud_off</span>Zero knowledge</span>
+                        <span class="chip"><span aria-hidden="true" class="material-symbols-outlined">memory</span>iOS Keychain</span>
+                        <span class="chip"><span aria-hidden="true" class="material-symbols-outlined">cloud_off</span>No document upload</span>
                         <span class="chip"><span aria-hidden="true" class="material-symbols-outlined">fingerprint</span>Biometric link</span>
                     </div>
                 </aside>
@@ -527,7 +527,7 @@
                 <div class="layer reveal">
                     <div class="layer__circle"><span aria-hidden="true" class="material-symbols-outlined fill">visibility_off</span></div>
                     <h3>Privacy layer</h3>
-                    <p>No ads, no trackers, and nothing from your documents is ever collected. Anonymous usage statistics can be turned off in Settings.</p>
+                    <p>No ads. Your documents and their contents are never sent to Sagelight. SageDocs collects only anonymous usage statistics through TelemetryDeck, a privacy-focused service that receives no personal data. You can turn that off in Settings.</p>
                 </div>
             </div>
         </div>
@@ -544,7 +544,7 @@
                 <div class="solid-card col-4 reveal" style="padding: 36px;">
                     <div class="card-icon"><span aria-hidden="true" class="material-symbols-outlined">event</span></div>
                     <h3 class="h-card" style="margin-bottom: 8px;">Expiry tracking</h3>
-                    <p style="color: var(--text-secondary); font-size: 15px;">Get reminded before your passport, ID, insurance, or vehicle registration expires. Reminders run on your device.</p>
+                    <p style="color: var(--text-secondary); font-size: 15px;">Get reminded 90, 30, 7 and 1 days before your passport, ID, insurance or vehicle papers expire, and on the day itself, at an hour you choose. Reminders run on your device.</p>
                 </div>
                 <div class="solid-card col-4 reveal" style="padding: 36px;">
                     <div class="card-icon"><span aria-hidden="true" class="material-symbols-outlined">cloud_sync</span></div>
@@ -570,6 +570,21 @@
                     <div class="card-icon"><span aria-hidden="true" class="material-symbols-outlined">delete_forever</span></div>
                     <h3 class="h-card" style="margin-bottom: 8px;">Delete by default</h3>
                     <p style="color: var(--text-secondary); font-size: 15px;">Delete a document and the ciphertext is erased. No soft delete, no shadow copies, no recovery vault.</p>
+                </div>
+                <div class="solid-card col-4 reveal" style="padding: 36px;">
+                    <div class="card-icon"><span aria-hidden="true" class="material-symbols-outlined">edit_note</span></div>
+                    <h3 class="h-card" style="margin-bottom: 8px;">Templates and auto-fill</h3>
+                    <p style="color: var(--text-secondary); font-size: 15px;">Eleven templates, including passport, ID, insurance and warranty, fill in the title, category and reminder schedule. Text on a photo, scan or PDF can fill in the fields on iPhone, iPad and Mac.</p>
+                </div>
+                <div class="solid-card col-4 reveal" style="padding: 36px;">
+                    <div class="card-icon"><span aria-hidden="true" class="material-symbols-outlined">widgets</span></div>
+                    <h3 class="h-card" style="margin-bottom: 8px;">Home Screen and Lock Screen</h3>
+                    <p style="color: var(--text-secondary); font-size: 15px;">Small, medium and large Home Screen widgets, plus a Lock Screen widget, show your next expiry dates. They show dates and icons only.</p>
+                </div>
+                <div class="solid-card col-4 reveal" style="padding: 36px;">
+                    <div class="card-icon"><span aria-hidden="true" class="material-symbols-outlined">timeline</span></div>
+                    <h3 class="h-card" style="margin-bottom: 8px;">Timeline and Needs Attention</h3>
+                    <p style="color: var(--text-secondary); font-size: 15px;">Needs Attention shows what has expired and what is due in the next 7 and 30 days. The Timeline lists every document by when it expires.</p>
                 </div>
             </div>
         </div>
@@ -609,7 +624,7 @@
             <div class="faq-list">
                 <details class="faq reveal">
                     <summary>How much does SageDocs cost?</summary>
-                    <div class="faq__body">SageDocs is offered as an auto-renewing subscription via the App Store at $2.99 per month or $24.99 per year. You can cancel anytime in iPhone Settings &rarr; [your Apple ID] &rarr; Subscriptions; cancellation takes effect at the end of the current period.</div>
+                    <div class="faq__body">SageDocs is free to download, and new users get 7 days of full access for free. After that, SageDocs Premium is $2.99 per month or $24.99 per year in the US App Store. Prices may vary by country and are shown in the App Store before you pay. You can cancel anytime in iPhone Settings &rarr; [your Apple ID] &rarr; Subscriptions; cancellation takes effect at the end of the current period.</div>
                 </details>
                 <details class="faq reveal">
                     <summary>How is my data encrypted?</summary>
@@ -640,7 +655,7 @@
         <div class="container">
             <div class="glass-card final-cta reveal">
                 <h2 class="h-section">Sovereign storage for your <span class="italic-em">most sensitive</span> documents.</h2>
-                <p class="text-lead">$2.99/month or $24.99/year on the App Store. Encrypted by design. Recoverable only by you.</p>
+                <p class="text-lead">7 days free, then $2.99/month or $24.99/year in the US App Store. Prices may vary by country and are shown before you pay.</p>
                 <div class="ctas">
                     <a href="https://apps.apple.com/app/apple-store/id6762064711?pt=128727832&amp;ct=sagelight-website&amp;mt=8" target="_blank" rel="noopener" onclick="gtagReportConversion('AW-17758801825/fQISCOmi2aocEKGfh5RC');" class="app-store-badge-link" aria-label="Download SageDocs on the App Store"><img src="assets/badges/app-store-badge.svg" alt="Download on the App Store" width="200" height="60" loading="lazy"></a>
                     <a href="privacy-policy.html" class="btn btn--ghost btn--xl">Read privacy policy</a>
