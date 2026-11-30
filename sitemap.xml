@@ -343,6 +343,8 @@
     <url>
         <loc>https://sagelight-studio.com/blog/apple-notes-files-vs-document-vault.html</loc>
         <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/blog/apple-notes-files-vs-document-vault.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/blog/note-file-cassaforte-carta-identita.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/blog/notizen-dateien-oder-tresor.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/blog/apple-notes-files-vs-document-vault.html"/>
         <lastmod>2026-11-02</lastmod>
     </url>
@@ -408,6 +410,7 @@
         <loc>https://sagelight-studio.com/blog/passport-id-expiry-reminders.html</loc>
         <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/blog/passport-id-expiry-reminders.html"/>
         <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/blog/reminder-expirare-pasaport-buletin.html"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/blog/przypomnienie-waznosc-dowodu-paszportu.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/blog/passport-id-expiry-reminders.html"/>
         <lastmod>2026-10-13</lastmod>
     </url>
@@ -426,6 +429,7 @@
     <url>
         <loc>https://sagelight-studio.com/blog/passport-id-validity/germany.html</loc>
         <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/blog/passport-id-validity/germany.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/blog/personalausweis-reisepass-gueltigkeit.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/blog/passport-id-validity/germany.html"/>
         <lastmod>2026-11-02</lastmod>
     </url>
@@ -438,6 +442,7 @@
     <url>
         <loc>https://sagelight-studio.com/blog/passport-id-validity/italy.html</loc>
         <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/blog/passport-id-validity/italy.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/blog/validita-carta-identita-passaporto.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/blog/passport-id-validity/italy.html"/>
         <lastmod>2026-11-02</lastmod>
     </url>
@@ -450,6 +455,7 @@
     <url>
         <loc>https://sagelight-studio.com/blog/passport-id-validity/poland.html</loc>
         <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/blog/passport-id-validity/poland.html"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/blog/waznosc-dowodu-osobistego-paszportu.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/blog/passport-id-validity/poland.html"/>
         <lastmod>2026-11-02</lastmod>
     </url>
@@ -591,6 +597,9 @@
         <loc>https://sagelight-studio.com/blog/store-passport-id-scans-safely.html</loc>
         <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/blog/store-passport-id-scans-safely.html"/>
         <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/blog/scanari-pasaport-buletin-in-siguranta.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/blog/copia-carta-identita-iphone.html"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/blog/skan-dowodu-osobistego-telefon.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/blog/ausweis-scan-iphone-sicher-speichern.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/blog/store-passport-id-scans-safely.html"/>
         <lastmod>2026-10-13</lastmod>
     </url>
@@ -747,6 +756,31 @@
         <loc>https://sagelight-studio.com/de/blog.html</loc>
         <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/blog.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/de/blog.html"/>
+        <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+        <loc>https://sagelight-studio.com/de/blog/ausweis-scan-iphone-sicher-speichern.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/blog/store-passport-id-scans-safely.html"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/blog/scanari-pasaport-buletin-in-siguranta.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/blog/copia-carta-identita-iphone.html"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/blog/skan-dowodu-osobistego-telefon.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/blog/ausweis-scan-iphone-sicher-speichern.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/blog/store-passport-id-scans-safely.html"/>
+        <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+        <loc>https://sagelight-studio.com/de/blog/notizen-dateien-oder-tresor.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/blog/apple-notes-files-vs-document-vault.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/blog/note-file-cassaforte-carta-identita.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/blog/notizen-dateien-oder-tresor.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/blog/apple-notes-files-vs-document-vault.html"/>
+        <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+        <loc>https://sagelight-studio.com/de/blog/personalausweis-reisepass-gueltigkeit.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/blog/passport-id-validity/germany.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/blog/personalausweis-reisepass-gueltigkeit.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/blog/passport-id-validity/germany.html"/>
         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
@@ -1318,6 +1352,24 @@
         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
+        <loc>https://sagelight-studio.com/it/blog/copia-carta-identita-iphone.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/blog/store-passport-id-scans-safely.html"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/blog/scanari-pasaport-buletin-in-siguranta.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/blog/copia-carta-identita-iphone.html"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/blog/skan-dowodu-osobistego-telefon.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/blog/ausweis-scan-iphone-sicher-speichern.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/blog/store-passport-id-scans-safely.html"/>
+        <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+        <loc>https://sagelight-studio.com/it/blog/note-file-cassaforte-carta-identita.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/blog/apple-notes-files-vs-document-vault.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/blog/note-file-cassaforte-carta-identita.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/blog/notizen-dateien-oder-tresor.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/blog/apple-notes-files-vs-document-vault.html"/>
+        <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
         <loc>https://sagelight-studio.com/it/blog/sagebills-utility-bills-scanning.html</loc>
         <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/blog/sagebills-utility-bills-scanning.html"/>
         <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/blog/scanare-arhivare-facturi-utilitati-iphone.html"/>
@@ -1401,6 +1453,13 @@
         <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/blog/sagemeet-transcription-openai.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/blog/sagemeet-transcription-openai.html"/>
         <lastmod>2026-11-17</lastmod>
+    </url>
+    <url>
+        <loc>https://sagelight-studio.com/it/blog/validita-carta-identita-passaporto.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/blog/passport-id-validity/italy.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/blog/validita-carta-identita-passaporto.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/blog/passport-id-validity/italy.html"/>
+        <lastmod>2026-11-30</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/it/sagebills.html</loc>
@@ -1602,6 +1661,14 @@
         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
+        <loc>https://sagelight-studio.com/pl/blog/przypomnienie-waznosc-dowodu-paszportu.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/blog/passport-id-expiry-reminders.html"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/blog/reminder-expirare-pasaport-buletin.html"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/blog/przypomnienie-waznosc-dowodu-paszportu.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/blog/passport-id-expiry-reminders.html"/>
+        <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
         <loc>https://sagelight-studio.com/pl/blog/sagebills-utility-bills-scanning.html</loc>
         <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/blog/sagebills-utility-bills-scanning.html"/>
         <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/blog/scanare-arhivare-facturi-utilitati-iphone.html"/>
@@ -1685,6 +1752,23 @@
         <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/blog/sagemeet-transcription-openai.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/blog/sagemeet-transcription-openai.html"/>
         <lastmod>2026-11-17</lastmod>
+    </url>
+    <url>
+        <loc>https://sagelight-studio.com/pl/blog/skan-dowodu-osobistego-telefon.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/blog/store-passport-id-scans-safely.html"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/blog/scanari-pasaport-buletin-in-siguranta.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/blog/copia-carta-identita-iphone.html"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/blog/skan-dowodu-osobistego-telefon.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/blog/ausweis-scan-iphone-sicher-speichern.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/blog/store-passport-id-scans-safely.html"/>
+        <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+        <loc>https://sagelight-studio.com/pl/blog/waznosc-dowodu-osobistego-paszportu.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/blog/passport-id-validity/poland.html"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/blog/waznosc-dowodu-osobistego-paszportu.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/blog/passport-id-validity/poland.html"/>
+        <lastmod>2026-11-30</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/pl/sagebills.html</loc>
@@ -1991,6 +2075,7 @@
         <loc>https://sagelight-studio.com/ro/blog/reminder-expirare-pasaport-buletin.html</loc>
         <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/blog/reminder-expirare-pasaport-buletin.html"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/blog/passport-id-expiry-reminders.html"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/blog/przypomnienie-waznosc-dowodu-paszportu.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/blog/passport-id-expiry-reminders.html"/>
         <lastmod>2026-11-02</lastmod>
     </url>
@@ -2032,6 +2117,9 @@
         <loc>https://sagelight-studio.com/ro/blog/scanari-pasaport-buletin-in-siguranta.html</loc>
         <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/blog/scanari-pasaport-buletin-in-siguranta.html"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/blog/store-passport-id-scans-safely.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/blog/copia-carta-identita-iphone.html"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/blog/skan-dowodu-osobistego-telefon.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/blog/ausweis-scan-iphone-sicher-speichern.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/blog/store-passport-id-scans-safely.html"/>
         <lastmod>2026-11-02</lastmod>
     </url>
