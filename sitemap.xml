@@ -29,7 +29,7 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/blog.html"/>
         <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/blog.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/blog.html"/>
-        <lastmod>2026-11-20</lastmod>
+        <lastmod>2026-11-30</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/cz/</loc>
@@ -215,12 +215,6 @@
         <lastmod>2026-05-10</lastmod>
     </url>
     <url>
-        <loc>https://sagelight-studio.com/privacy-wildflower-cottage.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/privacy-wildflower-cottage.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/privacy-wildflower-cottage.html"/>
-        <lastmod>2026-11-22</lastmod>
-    </url>
-    <url>
         <loc>https://sagelight-studio.com/pt/</loc>
         <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/"/>
         <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/"/>
@@ -236,23 +230,6 @@
         <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/"/>
         <lastmod>2026-11-02</lastmod>
-    </url>
-    <url>
-        <loc>https://sagelight-studio.com/request.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/request.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/request.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/request.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/request.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/request.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/request.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/request.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/request.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/request.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/request.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/request.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/request.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/request.html"/>
-        <lastmod>2026-11-06</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/ro/</loc>
@@ -278,6 +255,13 @@
         <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/sagebills.html"/>
         <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/sagebills.html"/>
         <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/sagebills.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/sagebills.html"/>
         <lastmod>2026-11-02</lastmod>
     </url>
@@ -305,6 +289,13 @@
         <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/sagemeet.html"/>
         <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/sagemeet.html"/>
         <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/sagemeet.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/sagemeet.html"/>
         <lastmod>2026-11-02</lastmod>
     </url>
@@ -514,7 +505,7 @@
         <loc>https://sagelight-studio.com/blog/sagebills-v1-launch.html</loc>
         <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/blog/sagebills-v1-launch.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/blog/sagebills-v1-launch.html"/>
-        <lastmod>2026-04-08</lastmod>
+        <lastmod>2026-11-30</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/blog/sagedocs-document-organization.html</loc>
@@ -702,63 +693,19 @@
         <lastmod>2026-11-17</lastmod>
     </url>
     <url>
-        <loc>https://sagelight-studio.com/cz/gdpr.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/gdpr.html"/>
-        <lastmod>2026-11-02</lastmod>
-    </url>
-    <url>
-        <loc>https://sagelight-studio.com/cz/privacy-policy.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/privacy-policy.html"/>
-        <lastmod>2026-11-02</lastmod>
-    </url>
-    <url>
-        <loc>https://sagelight-studio.com/cz/request.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/request.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/request.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/request.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/request.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/request.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/request.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/request.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/request.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/request.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/request.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/request.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/request.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/request.html"/>
-        <lastmod>2026-11-06</lastmod>
-    </url>
-    <url>
         <loc>https://sagelight-studio.com/cz/sagebills.html</loc>
         <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/sagebills.html"/>
         <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/sagebills.html"/>
         <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/sagebills.html"/>
         <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/sagebills.html"/>
         <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/sagebills.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/sagebills.html"/>
         <lastmod>2026-07-06</lastmod>
     </url>
@@ -786,25 +733,15 @@
         <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/sagemeet.html"/>
         <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/sagemeet.html"/>
         <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/sagemeet.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/sagemeet.html"/>
         <lastmod>2026-07-06</lastmod>
-    </url>
-    <url>
-        <loc>https://sagelight-studio.com/cz/terms.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/terms.html"/>
-        <lastmod>2026-11-02</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/de/blog.html</loc>
@@ -898,55 +835,21 @@
         <lastmod>2026-11-17</lastmod>
     </url>
     <url>
-        <loc>https://sagelight-studio.com/de/gdpr.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/gdpr.html"/>
-        <lastmod>2026-11-02</lastmod>
-    </url>
-    <url>
-        <loc>https://sagelight-studio.com/de/privacy-policy.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/privacy-policy.html"/>
-        <lastmod>2026-10-13</lastmod>
-    </url>
-    <url>
-        <loc>https://sagelight-studio.com/de/request.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/request.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/request.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/request.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/request.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/request.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/request.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/request.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/request.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/request.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/request.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/request.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/request.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/request.html"/>
-        <lastmod>2026-11-06</lastmod>
+        <loc>https://sagelight-studio.com/de/sagebills.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/sagebills.html"/>
+        <lastmod>2026-11-30</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/de/sagedocs.html</loc>
@@ -966,21 +869,21 @@
         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-        <loc>https://sagelight-studio.com/de/terms.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/terms.html"/>
-        <lastmod>2026-10-13</lastmod>
+        <loc>https://sagelight-studio.com/de/sagemeet.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/sagemeet.html"/>
+        <lastmod>2026-11-30</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/es/blog.html</loc>
@@ -1074,55 +977,21 @@
         <lastmod>2026-11-17</lastmod>
     </url>
     <url>
-        <loc>https://sagelight-studio.com/es/gdpr.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/gdpr.html"/>
-        <lastmod>2026-11-02</lastmod>
-    </url>
-    <url>
-        <loc>https://sagelight-studio.com/es/privacy-policy.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/privacy-policy.html"/>
-        <lastmod>2026-10-13</lastmod>
-    </url>
-    <url>
-        <loc>https://sagelight-studio.com/es/request.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/request.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/request.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/request.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/request.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/request.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/request.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/request.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/request.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/request.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/request.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/request.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/request.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/request.html"/>
-        <lastmod>2026-11-06</lastmod>
+        <loc>https://sagelight-studio.com/es/sagebills.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/sagebills.html"/>
+        <lastmod>2026-11-30</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/es/sagedocs.html</loc>
@@ -1142,21 +1011,21 @@
         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-        <loc>https://sagelight-studio.com/es/terms.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/terms.html"/>
-        <lastmod>2026-11-02</lastmod>
+        <loc>https://sagelight-studio.com/es/sagemeet.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/sagemeet.html"/>
+        <lastmod>2026-11-30</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/fr/blog.html</loc>
@@ -1250,55 +1119,21 @@
         <lastmod>2026-11-17</lastmod>
     </url>
     <url>
-        <loc>https://sagelight-studio.com/fr/gdpr.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/gdpr.html"/>
-        <lastmod>2026-11-02</lastmod>
-    </url>
-    <url>
-        <loc>https://sagelight-studio.com/fr/privacy-policy.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/privacy-policy.html"/>
-        <lastmod>2026-10-13</lastmod>
-    </url>
-    <url>
-        <loc>https://sagelight-studio.com/fr/request.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/request.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/request.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/request.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/request.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/request.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/request.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/request.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/request.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/request.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/request.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/request.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/request.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/request.html"/>
-        <lastmod>2026-11-06</lastmod>
+        <loc>https://sagelight-studio.com/fr/sagebills.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/sagebills.html"/>
+        <lastmod>2026-11-30</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/fr/sagedocs.html</loc>
@@ -1318,21 +1153,21 @@
         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-        <loc>https://sagelight-studio.com/fr/terms.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/terms.html"/>
-        <lastmod>2026-11-02</lastmod>
+        <loc>https://sagelight-studio.com/fr/sagemeet.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/sagemeet.html"/>
+        <lastmod>2026-11-30</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/hu/blog.html</loc>
@@ -1426,63 +1261,19 @@
         <lastmod>2026-11-17</lastmod>
     </url>
     <url>
-        <loc>https://sagelight-studio.com/hu/gdpr.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/gdpr.html"/>
-        <lastmod>2026-11-02</lastmod>
-    </url>
-    <url>
-        <loc>https://sagelight-studio.com/hu/privacy-policy.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/privacy-policy.html"/>
-        <lastmod>2026-11-02</lastmod>
-    </url>
-    <url>
-        <loc>https://sagelight-studio.com/hu/request.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/request.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/request.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/request.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/request.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/request.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/request.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/request.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/request.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/request.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/request.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/request.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/request.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/request.html"/>
-        <lastmod>2026-11-06</lastmod>
-    </url>
-    <url>
         <loc>https://sagelight-studio.com/hu/sagebills.html</loc>
         <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/sagebills.html"/>
         <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/sagebills.html"/>
         <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/sagebills.html"/>
         <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/sagebills.html"/>
         <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/sagebills.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/sagebills.html"/>
         <lastmod>2026-07-06</lastmod>
     </url>
@@ -1510,25 +1301,15 @@
         <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/sagemeet.html"/>
         <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/sagemeet.html"/>
         <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/sagemeet.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/sagemeet.html"/>
         <lastmod>2026-07-06</lastmod>
-    </url>
-    <url>
-        <loc>https://sagelight-studio.com/hu/terms.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/terms.html"/>
-        <lastmod>2026-11-02</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/it/blog.html</loc>
@@ -1622,55 +1403,21 @@
         <lastmod>2026-11-17</lastmod>
     </url>
     <url>
-        <loc>https://sagelight-studio.com/it/gdpr.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/gdpr.html"/>
-        <lastmod>2026-10-13</lastmod>
-    </url>
-    <url>
-        <loc>https://sagelight-studio.com/it/privacy-policy.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/privacy-policy.html"/>
-        <lastmod>2026-10-13</lastmod>
-    </url>
-    <url>
-        <loc>https://sagelight-studio.com/it/request.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/request.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/request.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/request.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/request.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/request.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/request.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/request.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/request.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/request.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/request.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/request.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/request.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/request.html"/>
-        <lastmod>2026-11-06</lastmod>
+        <loc>https://sagelight-studio.com/it/sagebills.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/sagebills.html"/>
+        <lastmod>2026-11-30</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/it/sagedocs.html</loc>
@@ -1690,21 +1437,21 @@
         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-        <loc>https://sagelight-studio.com/it/terms.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/terms.html"/>
-        <lastmod>2026-11-02</lastmod>
+        <loc>https://sagelight-studio.com/it/sagemeet.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/sagemeet.html"/>
+        <lastmod>2026-11-30</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/nl/blog.html</loc>
@@ -1798,55 +1545,21 @@
         <lastmod>2026-11-17</lastmod>
     </url>
     <url>
-        <loc>https://sagelight-studio.com/nl/gdpr.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/gdpr.html"/>
-        <lastmod>2026-11-02</lastmod>
-    </url>
-    <url>
-        <loc>https://sagelight-studio.com/nl/privacy-policy.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/privacy-policy.html"/>
-        <lastmod>2026-10-13</lastmod>
-    </url>
-    <url>
-        <loc>https://sagelight-studio.com/nl/request.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/request.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/request.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/request.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/request.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/request.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/request.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/request.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/request.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/request.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/request.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/request.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/request.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/request.html"/>
-        <lastmod>2026-11-06</lastmod>
+        <loc>https://sagelight-studio.com/nl/sagebills.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/sagebills.html"/>
+        <lastmod>2026-11-30</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/nl/sagedocs.html</loc>
@@ -1866,21 +1579,21 @@
         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-        <loc>https://sagelight-studio.com/nl/terms.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/terms.html"/>
-        <lastmod>2026-11-02</lastmod>
+        <loc>https://sagelight-studio.com/nl/sagemeet.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/sagemeet.html"/>
+        <lastmod>2026-11-30</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/pl/blog.html</loc>
@@ -1974,63 +1687,19 @@
         <lastmod>2026-11-17</lastmod>
     </url>
     <url>
-        <loc>https://sagelight-studio.com/pl/gdpr.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/gdpr.html"/>
-        <lastmod>2026-11-02</lastmod>
-    </url>
-    <url>
-        <loc>https://sagelight-studio.com/pl/privacy-policy.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/privacy-policy.html"/>
-        <lastmod>2026-11-02</lastmod>
-    </url>
-    <url>
-        <loc>https://sagelight-studio.com/pl/request.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/request.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/request.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/request.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/request.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/request.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/request.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/request.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/request.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/request.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/request.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/request.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/request.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/request.html"/>
-        <lastmod>2026-11-06</lastmod>
-    </url>
-    <url>
         <loc>https://sagelight-studio.com/pl/sagebills.html</loc>
         <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/sagebills.html"/>
         <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/sagebills.html"/>
         <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/sagebills.html"/>
         <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/sagebills.html"/>
         <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/sagebills.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/sagebills.html"/>
         <lastmod>2026-07-06</lastmod>
     </url>
@@ -2058,25 +1727,15 @@
         <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/sagemeet.html"/>
         <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/sagemeet.html"/>
         <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/sagemeet.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/sagemeet.html"/>
         <lastmod>2026-07-06</lastmod>
-    </url>
-    <url>
-        <loc>https://sagelight-studio.com/pl/terms.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/terms.html"/>
-        <lastmod>2026-11-02</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/pt/blog.html</loc>
@@ -2170,55 +1829,21 @@
         <lastmod>2026-11-17</lastmod>
     </url>
     <url>
-        <loc>https://sagelight-studio.com/pt/gdpr.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/gdpr.html"/>
-        <lastmod>2026-11-02</lastmod>
-    </url>
-    <url>
-        <loc>https://sagelight-studio.com/pt/privacy-policy.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/privacy-policy.html"/>
-        <lastmod>2026-10-13</lastmod>
-    </url>
-    <url>
-        <loc>https://sagelight-studio.com/pt/request.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/request.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/request.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/request.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/request.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/request.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/request.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/request.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/request.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/request.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/request.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/request.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/request.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/request.html"/>
-        <lastmod>2026-11-06</lastmod>
+        <loc>https://sagelight-studio.com/pt/sagebills.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/sagebills.html"/>
+        <lastmod>2026-11-30</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/pt/sagedocs.html</loc>
@@ -2238,28 +1863,28 @@
         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-        <loc>https://sagelight-studio.com/pt/terms.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/terms.html"/>
-        <lastmod>2026-11-02</lastmod>
+        <loc>https://sagelight-studio.com/pt/sagemeet.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/sagemeet.html"/>
+        <lastmod>2026-11-30</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/ro/blog.html</loc>
         <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/blog.html"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/blog.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/blog.html"/>
-        <lastmod>2026-11-20</lastmod>
+        <lastmod>2026-11-30</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/ro/blog/acte-de-pastrat-dupa-cumparare-masina-casa.html</loc>
@@ -2298,6 +1923,24 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/blog/alovoce-virtual-phone-assistant-romania.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/blog/alovoce-virtual-phone-assistant-romania.html"/>
         <lastmod>2026-11-06</lastmod>
+    </url>
+    <url>
+        <loc>https://sagelight-studio.com/ro/blog/cheie-openai-proprie-byok-notite-sedinta.html</loc>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/blog/cheie-openai-proprie-byok-notite-sedinta.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/ro/blog/cheie-openai-proprie-byok-notite-sedinta.html"/>
+        <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+        <loc>https://sagelight-studio.com/ro/blog/export-criptat-partajare-selectiva-sagedocs.html</loc>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/blog/export-criptat-partajare-selectiva-sagedocs.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/ro/blog/export-criptat-partajare-selectiva-sagedocs.html"/>
+        <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+        <loc>https://sagelight-studio.com/ro/blog/factura-anormal-de-mare-luna-de-luna.html</loc>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/blog/factura-anormal-de-mare-luna-de-luna.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/ro/blog/factura-anormal-de-mare-luna-de-luna.html"/>
+        <lastmod>2026-11-30</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/ro/blog/factura-curent-explicata.html</loc>
@@ -2410,61 +2053,10 @@
         <lastmod>2026-11-17</lastmod>
     </url>
     <url>
-        <loc>https://sagelight-studio.com/ro/gdpr.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/gdpr.html"/>
-        <lastmod>2026-05-25</lastmod>
-    </url>
-    <url>
         <loc>https://sagelight-studio.com/ro/parteneri.html</loc>
         <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/parteneri.html"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/partners.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/partners.html"/>
-        <lastmod>2026-11-06</lastmod>
-    </url>
-    <url>
-        <loc>https://sagelight-studio.com/ro/privacy-policy.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/privacy-policy.html"/>
-        <lastmod>2026-05-25</lastmod>
-    </url>
-    <url>
-        <loc>https://sagelight-studio.com/ro/request.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/request.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/request.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/request.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/request.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/request.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/request.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/request.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/request.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/request.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/request.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/request.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/request.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/request.html"/>
         <lastmod>2026-11-06</lastmod>
     </url>
     <url>
@@ -2474,8 +2066,15 @@
         <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/sagebills.html"/>
         <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/sagebills.html"/>
         <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/sagebills.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/sagebills.html"/>
-        <lastmod>2026-11-02</lastmod>
+        <lastmod>2026-11-30</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/ro/sagedocs.html</loc>
@@ -2492,7 +2091,7 @@
         <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/sagedocs.html"/>
         <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/sagedocs.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/sagedocs.html"/>
-        <lastmod>2026-05-25</lastmod>
+        <lastmod>2026-11-30</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/ro/sagemeet.html</loc>
@@ -2501,25 +2100,15 @@
         <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/sagemeet.html"/>
         <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/sagemeet.html"/>
         <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/sagemeet.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/sagemeet.html"/>
-        <lastmod>2026-11-02</lastmod>
-    </url>
-    <url>
-        <loc>https://sagelight-studio.com/ro/terms.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/terms.html"/>
-        <lastmod>2026-11-02</lastmod>
+        <lastmod>2026-11-30</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/sv/blog.html</loc>
@@ -2613,55 +2202,21 @@
         <lastmod>2026-11-17</lastmod>
     </url>
     <url>
-        <loc>https://sagelight-studio.com/sv/gdpr.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/gdpr.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/gdpr.html"/>
-        <lastmod>2026-11-02</lastmod>
-    </url>
-    <url>
-        <loc>https://sagelight-studio.com/sv/privacy-policy.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/privacy-policy.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/privacy-policy.html"/>
-        <lastmod>2026-10-13</lastmod>
-    </url>
-    <url>
-        <loc>https://sagelight-studio.com/sv/request.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/request.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/request.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/request.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/request.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/request.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/request.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/request.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/request.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/request.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/request.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/request.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/request.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/request.html"/>
-        <lastmod>2026-11-06</lastmod>
+        <loc>https://sagelight-studio.com/sv/sagebills.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/sagebills.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/sagebills.html"/>
+        <lastmod>2026-11-30</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/sv/sagedocs.html</loc>
@@ -2681,20 +2236,20 @@
         <lastmod>2026-10-13</lastmod>
     </url>
     <url>
-        <loc>https://sagelight-studio.com/sv/terms.html</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/terms.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/terms.html"/>
-        <lastmod>2026-10-13</lastmod>
+        <loc>https://sagelight-studio.com/sv/sagemeet.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="hu" href="https://sagelight-studio.com/hu/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://sagelight-studio.com/pl/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="cs" href="https://sagelight-studio.com/cz/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://sagelight-studio.com/de/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://sagelight-studio.com/fr/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://sagelight-studio.com/es/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://sagelight-studio.com/it/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://sagelight-studio.com/nl/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/sagemeet.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/sagemeet.html"/>
+        <lastmod>2026-11-30</lastmod>
     </url>
 </urlset>

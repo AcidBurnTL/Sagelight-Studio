@@ -2,7 +2,7 @@
 // Static site checks. Exits 1 on any error. Run: node scripts/check-site.mjs
 import { readFileSync, existsSync, statSync } from 'node:fs';
 import { dirname, join, normalize } from 'node:path';
-import { listHtml, ROOT, ORIGIN, urlToFile, fileToUrl } from './lib.mjs';
+import { listHtml, ROOT, ORIGIN, urlToFile, fileToUrl, sitemapExcluded, blogRedirectTarget } from './lib.mjs';
 import { buildRequestMailto, isReplyEmail, REQUEST_TO } from '../assets/request-mailto.js';
 
 // Third-party scripts allowed on the site (owner decision 2026-10: Google Ads tag
@@ -13,6 +13,7 @@ const APP_IDS = ['6762064711', '6762021142', '6761443109'];
 const errors = [];
 const err = (file, msg) => errors.push(`${file}: ${msg}`);
 const titles = new Map(), descs = new Map(), pages = new Map();
+const indexable = new Map();
 
 const files = listHtml();
 for (const file of files) {
@@ -70,8 +71,12 @@ for (const file of files) {
   if (!canon) err(file, 'missing canonical');
   else {
     if (!canon.startsWith(ORIGIN + '/')) err(file, `canonical not absolute: ${canon}`);
-    if (urlToFile(canon) !== file) err(file, `canonical not self-referencing: ${canon}`);
+    const redirectTo = blogRedirectTarget(file);
+    if (redirectTo) {
+      if (urlToFile(canon) !== redirectTo) err(file, `blog redirect canonical should be ${fileToUrl(redirectTo)}, got ${canon}`);
+    } else if (urlToFile(canon) !== file) err(file, `canonical not self-referencing: ${canon}`);
   }
+  indexable.set(file, !/<meta name="robots" content="[^"]*noindex/.test(html));
   if (/<meta name="keywords"/.test(html)) err(file, 'meta keywords present');
 
   // smart banner points at a real app
@@ -182,6 +187,18 @@ if (oversized.ok || oversized.reason !== 'too-long' || !oversized.text || !overs
 const formJs = readFileSync(join(ROOT, 'assets/request-form.js'), 'utf8');
 if (/requestSubmit|\.submit\(/.test(formJs)) err('assets/request-form.js', 'form is submitted programmatically');
 if (formJs.indexOf('config.opened') < formJs.indexOf("addEventListener('submit'")) err('assets/request-form.js', 'opened message is assigned outside the submit handler');
+
+// Every indexable page is in sitemap.xml, except the explicit sitemapExcluded() list.
+const sitemapPath = join(ROOT, 'sitemap.xml');
+if (!existsSync(sitemapPath)) err('sitemap.xml', 'missing');
+else {
+  const locFiles = [...readFileSync(sitemapPath, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => urlToFile(m[1]));
+  const included = files.filter((file) => indexable.get(file) && !sitemapExcluded(file));
+  if (locFiles.length !== included.length) err('sitemap.xml', `expected ${included.length} URLs, found ${locFiles.length}`);
+  const listed = new Set(locFiles);
+  for (const file of included) if (!listed.has(file)) err(file, 'indexable page missing from sitemap.xml');
+  for (const file of locFiles) if (sitemapExcluded(file) || !indexable.get(file)) err(file, 'page should not be in sitemap.xml');
+}
 
 if (errors.length) {
   console.error(`check-site: ${errors.length} problem(s)\n` + errors.map(e => '  - ' + e).join('\n'));
