@@ -39,6 +39,7 @@ export function sitemapExcluded(file) {
   const base = file.split('/').pop();
   if (base === 'request.html') return true;
   if (file === 'privacy-wildflower-cottage.html') return true;
+  if (file === 'privacy-masa-de-carti.html' || file === 'ro/privacy-masa-de-carti.html') return true;
   if (LOCALES.some((locale) =>
     file === `${locale}/privacy-policy.html` ||
     file === `${locale}/terms.html` ||
