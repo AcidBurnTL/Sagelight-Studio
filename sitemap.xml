@@ -151,6 +151,13 @@
         <lastmod>2026-11-02</lastmod>
     </url>
     <url>
+        <loc>https://sagelight-studio.com/masa-de-carti.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/masa-de-carti.html"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/masa-de-carti.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/masa-de-carti.html"/>
+        <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
         <loc>https://sagelight-studio.com/nl/</loc>
         <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/"/>
         <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/"/>
@@ -212,7 +219,7 @@
         <xhtml:link rel="alternate" hreflang="pt-PT" href="https://sagelight-studio.com/pt/privacy-policy.html"/>
         <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/privacy-policy.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/privacy-policy.html"/>
-        <lastmod>2026-05-10</lastmod>
+        <lastmod>2026-12-02</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/pt/</loc>
@@ -2051,6 +2058,13 @@
         <xhtml:link rel="alternate" hreflang="sv" href="https://sagelight-studio.com/sv/blog/sagemeet-transcription-openai.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/blog/sagemeet-transcription-openai.html"/>
         <lastmod>2026-11-17</lastmod>
+    </url>
+    <url>
+        <loc>https://sagelight-studio.com/ro/masa-de-carti.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/masa-de-carti.html"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/masa-de-carti.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/masa-de-carti.html"/>
+        <lastmod>2026-12-02</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/ro/parteneri.html</loc>
