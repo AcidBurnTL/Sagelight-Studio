@@ -8,7 +8,7 @@ import { buildRequestMailto, isReplyEmail, REQUEST_TO } from '../assets/request-
 // Third-party scripts allowed on the site (owner decision 2026-10: Google Ads tag
 // under Consent Mode v2, default denied). Anything else fails the build.
 const SCRIPT_HOSTS_ALLOWED = ['www.googletagmanager.com'];
-const APP_IDS = ['6762064711', '6762021142', '6761443109'];
+const APP_IDS = ['6762064711', '6762021142', '6761443109', '6842564283'];
 
 const errors = [];
 const err = (file, msg) => errors.push(`${file}: ${msg}`);

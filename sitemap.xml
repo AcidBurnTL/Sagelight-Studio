@@ -134,6 +134,13 @@
         <lastmod>2026-11-02</lastmod>
     </url>
     <url>
+        <loc>https://sagelight-studio.com/integrame.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/integrame.html"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/integrame.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/integrame.html"/>
+        <lastmod>2026-12-05</lastmod>
+    </url>
+    <url>
         <loc>https://sagelight-studio.com/it/</loc>
         <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/"/>
         <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/"/>
@@ -155,7 +162,7 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/masa-de-carti.html"/>
         <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/masa-de-carti.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/masa-de-carti.html"/>
-        <lastmod>2026-12-05</lastmod>
+        <lastmod>2026-12-02</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/nl/</loc>
@@ -203,6 +210,13 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/press-kit.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/press-kit.html"/>
         <lastmod>2026-11-02</lastmod>
+    </url>
+    <url>
+        <loc>https://sagelight-studio.com/privacy-integrame.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/privacy-integrame.html"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/privacy-integrame.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/privacy-integrame.html"/>
+        <lastmod>2026-12-05</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/privacy-policy.html</loc>
@@ -2060,11 +2074,18 @@
         <lastmod>2026-11-17</lastmod>
     </url>
     <url>
+        <loc>https://sagelight-studio.com/ro/integrame.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/integrame.html"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/integrame.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/integrame.html"/>
+        <lastmod>2026-12-05</lastmod>
+    </url>
+    <url>
         <loc>https://sagelight-studio.com/ro/masa-de-carti.html</loc>
         <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/masa-de-carti.html"/>
         <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/masa-de-carti.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/masa-de-carti.html"/>
-        <lastmod>2026-12-05</lastmod>
+        <lastmod>2026-12-02</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/ro/parteneri.html</loc>
@@ -2072,6 +2093,13 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/partners.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/partners.html"/>
         <lastmod>2026-11-06</lastmod>
+    </url>
+    <url>
+        <loc>https://sagelight-studio.com/ro/privacy-integrame.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sagelight-studio.com/privacy-integrame.html"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://sagelight-studio.com/ro/privacy-integrame.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sagelight-studio.com/privacy-integrame.html"/>
+        <lastmod>2026-12-05</lastmod>
     </url>
     <url>
         <loc>https://sagelight-studio.com/ro/sagebills.html</loc>
