@@ -83,6 +83,22 @@ for (const file of files) {
   const banner = html.match(/<meta name="apple-itunes-app" content="app-id=(\d+)/)?.[1];
   if (banner && !APP_IDS.includes(banner)) err(file, `unknown apple-itunes-app id ${banner}`);
 
+  // Campaign attribution for SageBills and SageMeet. Extend this check to SageDocs (6762064711) once that PR lands.
+  for (const [, href] of html.matchAll(/href="([^"]+)"/g)) {
+    if (!/apps\.apple\.com/.test(href) || !/id(?:6762021142|6761443109)/.test(href)) continue;
+    if (!href.includes('pt=128727832')) err(file, `App Store link missing pt=128727832: ${href}`);
+    const ct = href.match(/(?:[?&]|&amp;)ct=([^&"]*)/);
+    if (!ct || !/^[a-z0-9-]{1,40}$/.test(ct[1])) err(file, `App Store link ct must match /^[a-z0-9-]{1,40}$/: ${href}`);
+  }
+  for (const [, content] of html.matchAll(/<meta name="apple-itunes-app" content="([^"]*)"/g)) {
+    if (!/app-id=(?:6762021142|6761443109)\b/.test(content)) continue;
+    if (!/affiliate-data=/.test(content) || !content.includes('pt=128727832')) {
+      err(file, `apple-itunes-app missing affiliate-data pt: ${content}`);
+    }
+    const ct = content.match(/(?:[?&]|&amp;)ct=([^&"]*)/);
+    if (!ct || !/^[a-z0-9-]{1,40}$/.test(ct[1])) err(file, `apple-itunes-app ct must match /^[a-z0-9-]{1,40}$/: ${content}`);
+  }
+
   const alts = Object.fromEntries([...html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)].map(m => [m[1], m[2]]));
   pages.set(fileToUrl(file), { file, alts });
 }
