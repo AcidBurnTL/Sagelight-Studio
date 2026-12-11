@@ -34,6 +34,7 @@
     <meta name="twitter:title" content="Medicinska dokument och försäkringar för familjen, i SageDocs">
     <meta name="twitter:description" content="Du förvarar hushållets medicinska dokument och försäkringsbrev i ett krypterat valv, på dina enheter, med en lokal påminnelse vid utgång, och du skickar bara ett dokument.">
     <meta name="twitter:image" content="https://sagelight-studio.com/assets/og/blog.png">
+    <meta name="apple-itunes-app" content="app-id=6762064711, affiliate-data=pt=128727832&amp;ct=blog-sv-sd-medical&amp;mt=8">
     <meta name="theme-color" content="#191724">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
     <link rel="canonical" href="https://sagelight-studio.com/sv/blog/sagedocs-medical-documents-insurance.html">
@@ -261,7 +262,7 @@
 </ul>
 <p>En digital kopia hjälper dig att hitta försäkringsnumret eller att skicka ett dokument. Den ersätter inte originalet där papperet krävs. SageDocs är ett verktyg för personlig hantering, inte ett juridiskt arkiv och inte en ersättning för officiella register.</p>
 <h2>Varför ett valv är värt det, inte bildbiblioteket</h2>
-<p>Ett läkarintyg eller ett försäkringsbrev innehåller uppgifter som du inte vill lämna i ett foto i biblioteket, i ett gammalt e-postmeddelande eller i en chatt. I SageDocs krypteras varje bilaga på enheten med AES-256-GCM, före lagring. Åtkomsten sker med huvud-PIN, Face ID eller Touch ID, och nycklarna stannar i Keychain. Inte en enda byte av dina dokument lämnar enheten till Sagelight.</p>
+<p>Ett läkarintyg eller ett försäkringsbrev innehåller uppgifter som du inte vill lämna i ett foto i biblioteket, i ett gammalt e-postmeddelande eller i en chatt. I SageDocs krypteras varje bilaga på enheten med AES-256-GCM, före lagring. Åtkomsten sker med huvud-PIN, Face ID eller Touch ID, och nycklarna stannar i Keychain. Dina dokument och deras innehåll skickas aldrig till Sagelight. SageDocs samlar bara in anonym användningsstatistik via TelemetryDeck, en integritetstjänst utan personuppgifter.</p>
 <p>Om du slår på iCloud-synk tar Apple bara emot chiffertext. Om du glömmer huvud-PIN och inte kan autentisera dig biometriskt kan dokumenten inte återställas: det finns ingen återställning av nycklarna.</p>
 <p>Hur krypteringen är byggd finns redan i <a href="sagedocs-encrypted-documents.html">guiden om valvet för krypterade dokument</a>. Varför bildbiblioteket och e-posten är en svag plats för kopior av dokument förklaras i <a href="../../blog/store-passport-id-scans-safely.html" hreflang="en" lang="en">guiden om skanningar av id-kort och pass</a> (på engelska); samma resonemang gäller ett försäkringsbrev eller ett medicinskt dokument.</p>
 <h2>Hur du skiljer dem åt när det är flera personer</h2>
@@ -296,11 +297,11 @@
                         <div><dt>Var de finns</dt><dd>På din enhet, AES-256-GCM</dd></div>
                         <div><dt>Lås upp</dt><dd>Face ID / Touch ID + huvud-PIN</dd></div>
                         <div><dt>Synkronisering</dt><dd>Din iCloud, krypterad (valfritt)</dd></div>
-                        <div><dt>Lämnar telefonen</dt><dd>0 byte till Sagelight</dd></div>
-                        <div><dt>Pris</dt><dd>2,99 $/månad eller 24,99 $/år · 7 dagars gratis provperiod</dd></div>
+                        <div><dt>Lämnar telefonen</dt><dd>Dokument skickas aldrig till Sagelight. Anonym användningsstatistik går till TelemetryDeck.</dd></div>
+                        <div><dt>Pris</dt><dd>39 kr/månad eller 299 kr/år · 7 dagar gratis</dd></div>
                     </dl>
                     <div class="post-cta__actions">
-                        <a class="badge" href="https://apps.apple.com/app/apple-store/id6762064711?pt=128727832&amp;ct=sagelight-website&amp;mt=8" target="_blank" rel="noopener" onclick="gtagReportConversion('AW-17758801825/fQISCOmi2aocEKGfh5RC');"><img src="../../assets/badges/app-store-badge.svg" alt="Ladda ner från App Store" width="156" height="52"></a>
+                        <a class="badge" href="https://apps.apple.com/app/apple-store/id6762064711?pt=128727832&amp;ct=sv-sd-medical&amp;mt=8" target="_blank" rel="noopener" onclick="gtagReportConversion('AW-17758801825/fQISCOmi2aocEKGfh5RC');"><img src="../../assets/badges/app-store-badge.svg" alt="Ladda ner från App Store" width="156" height="52"></a>
                         <a class="textlink" href="../sagedocs.html">Så fungerar SageDocs →</a>
                     </div>
                 </div>
@@ -372,7 +373,7 @@
     </div>
     <div class="footer__bottom">
         <span>© 2026 Sagelight Studio · Byggt i Rumänien, EU</span>
-        <span>skickat till oss: 0 byte</span>
+        <span>dokument skickas inte till oss; anonym statistik via TelemetryDeck</span>
     </div>
 </footer>
 <script src="../../assets/theme.js?v=20261102a"></script>
