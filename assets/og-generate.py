@@ -295,6 +295,13 @@ BLOG_POSTS = [
         "footer": "Întreținere · Audits · Tenant Rights",
     },
     {
+        "out": "blog-which-ai-should-i-pay-for-2027.png",
+        "eyebrow": "Blog · Guides",
+        "title_lines": [[("Which AI should", "reg")], [("you ", "reg"), ("pay for?", "em")]],
+        "subtitle": "ChatGPT, Claude, Gemini, Copilot or Perplexity: how to pick, what a year costs, and when the free plan is enough.",
+        "footer": "2027 · Prices · Free plans · Quiz",
+    },
+    {
         "out": "blog-store-passport-id-scans-safely.png",
         "eyebrow": "Blog · Documents",
         "title_lines": [[("Passport scans", "reg")], [("stored ", "reg"), ("safely.", "em")]],
